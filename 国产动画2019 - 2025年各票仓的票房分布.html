@@ -1,0 +1,160 @@
+<!--
+	此示例下载自 https://echarts.apache.org/examples/zh/editor.html?c=heatmap-cartesian&code=1VZfbxNHEH9H4jusCNGB5IQ722cSA6loVakP9KVU4iGyxNp3tk-cfdb5HBJCJBRKSSJCqUjEnxCaIiBRq4aojYTj_HvoV_HayVO-Qmf2du98l7Sij2AT_3Z2fzO7M7MzW3CqdY9MmNStkytkVEmq2jDb2lQSBGBSDaEWwmQIUyFMh1AHeLQzow0MdV7NHO3MKrlLp0_5lgqWN3HNHDNt31y7ea_b2me_PGbNaSS3W4-i4-ZsZMyWlmLrF8IxWpF2DOpRtHD6FIF_o2qCwFe7mEtwrCVIOiNwEoZDAqcAJwVOJwgsEXwgII1zACNfFxj5wwIjPyUw8MGc4MOigI8EyQcc8AEgPy1whA8TyOdzuAimuR3AqILvGXDABxDhwwD5fB1g5Esc8AEjn-8LMHzBLYKvcz7fJkCkqwIjnVMAI527GDDQYbmgZ3zzGs4BDviAkc-3DBj53EWAOf_0qdxghdbOWZ5ZIVdGyCiCUaRygPo4SObI3btEGVBy53kOODXPcqoQ_0ncgGd5tpn1MYzMcS-LmbTbbq2yubXuwjYmPRkgInPZkx-679ba20-7LxF0ZvbZzI-seV8Rp7HNIioomFXPdKXQc2pZoqlyBDauexPcKik6Ve-6dQewNpTgoxumVSqjjrxjG5DGBcd2XBj2pVIphUwJJfVGXuy1s7jRmV_vbm-y1vujnZd-unf_gKux-vcz2HF7exeuG5tfbO_Ow3w_XrmokpM2A54PDGcyGTCMFN-65zi2Z8GRhNNqTt1Cl8JaOKlUXqOGYVVLPQfP08Ktkus0qsZXQrVbytNzSR0zJfijDg6flzryjmuYrlzdZxjgkN6ZG5bhlcFCRPgdNaxGPQtJIqXj18vUcG6DCpUka-NkCP5z0_7Nx--gFhiNuORk7xcdt0I9iHCWFBvVAh7-XI26tFI_L51CiGt6DbdKbsoxIZcNa4zUUfWVM-jrgdt-rDHSl86MnJ3kpXbU1zSIVQrSOTd1-QLwRqJqRnrjDGE9OxkWz4gC7d8UiOydX-l8WOAKelnJ3FR_lHUT7g7-9uRBybWMIAnKMm11vT-S94o2FAjE7QgFriQFkrzjeU4FREm1XwltjV8dtyCm8ppO1CA6SoF6ZslxJyQXt571-5XM8JpteVddE8STpF7GHPDchpkgFGTxII8qfcVh_GDz6Cuq-FFyZCoIO4U9XLOqnGPD7_EswQyNEb63CrdC60Vq182oQpo3bVzgOh6cJwuVxi8EJ9xEXddhbxbWljEKJLU3HBOf7qIwVz5DP_2nbyIVVFfVSOEas-oNan9Lw9JVsaBqyfpUoeNZostRgdqFhk3zuHPuC1_suBbUdlBeBnQHrFE7lt0pTG9y4QJhH9-391a7iy80tf9gb-vg43Is6SHD_YU__RVbCBX78ME8ezJzGyscW3_dfbxx8PC3w3vTrLVwuLjPa_1s7MaE14qzUCItdFaabP8-XPPDN68OZv_sLP_qKzlY32s3W2x9i71Yg8XYKN6usq0H7M1rNrcSM-TSagmcge8fHdqscFOQExdT2tdahudEIa0X0kUOzaG8RkWm6GbGTCuS-T-L-6d3KkHA5i916D2yb0R6aBBq9E138R3bWxcn_v05P_GjztJm5_nT7vQWe7gtChytGnaQyrIsBqaLRTivlMaOJj0TnY6dDy4h71Jf2g0gyQ1LaaRjqgn-GUwGPQuW-d7QebS3f2bLz9hGi31o4rneQocQJ8KpubVjpbxuQlpD8RBP4uB4VVrBKtLbK0KTosSUTerBOyyU-zUG_wYi9HsQvHibjvsj7j50bRBVuGaiEIT9rKdghUIRGb-r4fsw2t_ICDw3yBdSfVBBQgWRHIuKIxVGToU7NCu1Mq33FONjLugNNbyPTg5y8DZJQZxPckrMc0k_okFoxQ88lKcu_QM&enc=deflate
+	⚠ 请注意，该图表不是 Apache ECharts 官方示例，而是由用户代码生成的。请注意鉴别其内容。
+-->
+<!DOCTYPE html>
+<html lang="en" style="height: 100%">
+<head>
+  <meta charset="utf-8">
+</head>
+<body style="height: 100%; margin: 0">
+  <div id="container" style="height: 100%"></div>
+
+  
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  
+  <!-- Uncomment this line if you want to dataTool extension
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5/dist/extension/dataTool.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use gl extension
+  <script type="text/javascript" src="https://echarts.apache.org/zh/js/vendors/echarts-gl/dist/echarts-gl.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to echarts-stat extension
+  <script type="text/javascript" src="https://echarts.apache.org/zh/js/vendors/echarts-stat/dist/ecStat.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to echarts-graph-modularity extension
+  <script type="text/javascript" src="https://echarts.apache.org/zh/js/vendors/echarts-graph-modularity/dist/echarts-graph-modularity.min.js"></script>
+  -->
+  <!-- Uncomment this line if you want to use map
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+  -->
+  <!-- Uncomment these two lines if you want to use bmap extension
+  <script type="text/javascript" src="https://api.map.baidu.com/api?v=3.0&ak=YOUR_API_KEY"></script>
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5/dist/extension/bmap.min.js"></script>
+  -->
+
+  <script type="text/javascript">
+    var dom = document.getElementById('container');
+    var myChart = echarts.init(dom, null, {
+      renderer: 'canvas',
+      useDirtyRect: false
+    });
+    var app = {};
+    
+    var option;
+
+    const years = ['2019年', '2020年', '2021年', '2022年', '2023年', '2024年', '2025年（1-8月）'];
+const cityLevels = ['一线城市', '二线城市', '三线城市', '四线城市', '五线城市'];
+
+const data = [
+    [0, 0, 17], [0, 1, 46], [0, 2, 18], [0, 3, 12], [0, 4, 6],
+    [1, 0, 16], [1, 1, 45], [1, 2, 19], [1, 3, 13], [1, 4, 7],
+    [2, 0, 16], [2, 1, 45], [2, 2, 19], [2, 3, 14], [2, 4, 7],
+    [3, 0, 14], [3, 1, 43], [3, 2, 22], [3, 3, 14], [3, 4, 7],
+    [4, 0, 12], [4, 1, 42], [4, 2, 22], [4, 3, 15], [4, 4, 8],
+    [5, 0, 9], [5, 1, 40], [5, 2, 25], [5, 3, 17], [5, 4, 9],
+    [6, 0, 11], [6, 1, 40], [6, 2, 24], [6, 3, 16], [6, 4, 9]
+].map(item => [item[0], item[1], item[2] || '-']);
+
+option = {
+  title: {
+    text: '国产动画2019 - 2025年各票仓的票房分布',
+    left: 'center',
+    top: 10,
+    textStyle: { fontSize: 18, fontWeight: 'bold', color: '#333' },
+    subtext: '数据维度：城市等级×年份（单位：%）',
+    subtextStyle: { fontSize: 12, color: '#666' }
+  },
+  tooltip: {
+    position: 'top',
+    padding: 10,
+    backgroundColor: 'rgba(255, 255, 255, 0.9)',
+    borderColor: '#ddd',
+    borderWidth: 1,
+    borderRadius: 4,
+    boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
+    textStyle: { color: '#333' },
+    formatter: function(params) {
+      return `
+        <div style="font-weight:bold;">${years[params.data[0]]}</div>
+        <div>城市等级：${cityLevels[params.data[1]]}</div>
+        <div>票房占比：${params.data[2]}%</div>
+      `;
+    }
+  },
+  grid: {
+    height: '55%',
+    top: '18%',
+    left: '8%',
+    right: '5%',
+    bottom: '20%'
+  },
+  xAxis: {
+    type: 'category',
+    data: years,
+    splitArea: { show: true, areaStyle: { color: ['#f9f9f9', '#f0f0f0'] } },
+    axisLine: { lineStyle: { color: '#ddd' } },
+    axisTick: { show: false },
+    axisLabel: { rotate: 20, fontSize: 12, color: '#555', interval: 0 }
+  },
+  yAxis: {
+    type: 'category',
+    data: cityLevels,
+    splitArea: { show: true, areaStyle: { color: ['#f9f9f9', '#f0f0f0'] } },
+    axisLine: { lineStyle: { color: '#ddd' } },
+    axisTick: { show: false },
+    axisLabel: { fontSize: 12, color: '#555', fontWeight: '500' }
+  },
+  visualMap: {
+    min: 0,
+    max: 50,
+    calculable: true,
+    orient: 'horizontal',
+    left: '38%', // 左侧留10%边距
+    right: '50%', // 右侧留10%边距（配合width实现自适应长度）
+    bottom: '8%',
+    width: '80%', // 核心：颜色条长度设为容器80%（大幅增加长度）
+    range: [0, 50],
+    color: ['#731E16', '#c45c4f', '#e8b1a9', '#f5e6e4'],
+    borderColor: '#ddd',
+    borderWidth: 1,
+    textStyle: { fontSize: 12, color: '#666' },
+    itemWidth: 15,
+    itemHeight: 150, // 略微增加高度，更易点击
+    handleStyle: {
+      color: '#fff',
+      borderColor: '#731E16',
+      borderWidth: 1,
+      shadowBlur: 5,
+      shadowColor: 'rgba(0,0,0,0.2)',
+      size: 15 // 滑块尺寸增大，更易滑动
+    }
+  },
+  series: [
+    {
+      name: '票房占比',
+      type: 'heatmap',
+      data: data,
+      itemStyle: { borderRadius: 4, borderWidth: 1, borderColor: '#fff' },
+      label: {
+        show: true,
+        color: params => params.data[2] > 25 ? '#fff' : '#555',
+        fontSize: 12,
+        fontWeight: '500'
+      },
+      emphasis: {
+        itemStyle: { shadowBlur: 10, shadowColor: 'rgba(0, 0, 0, 0.3)', borderColor: '#fff', borderWidth: 2 }
+      }
+    }
+  ]
+};
+
+
+    if (option && typeof option === 'object') {
+      myChart.setOption(option);
+    }
+
+    window.addEventListener('resize', myChart.resize);
+  </script>
+</body>
+</html>
